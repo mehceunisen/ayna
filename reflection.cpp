@@ -9,7 +9,6 @@
 #define COUNT_ARGS_IMPL(_1, _2, _3, _4, _5, N, ...) N
 #define COUNT_ARGS(...) COUNT_ARGS_IMPL(__VA_ARGS__, 5, 4, 3, 2, 1)
 
-
 #define FOR_EACH_1(F, Type, x) F(Type, x)
 #define FOR_EACH_2(F, Type, x, ...) F(Type, x), FOR_EACH_1(F, Type, __VA_ARGS__)
 #define FOR_EACH_3(F, Type, x, ...) F(Type, x), FOR_EACH_2(F, Type, __VA_ARGS__)
